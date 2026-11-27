@@ -1,11 +1,46 @@
-# Hola, soy Damián 👋
+# Angel Damián Rodríguez
 
-Desarrollo aplicaciones web, APIs y automatizaciones. Trabajo con TypeScript, React, NestJS y PostgreSQL para resolver problemas de gestión, búsqueda de documentos y procesamiento de datos.
+**Desarrollador Fullstack · TypeScript · NestJS · React · PostgreSQL**
+Buenos Aires, Argentina · Actualmente en **Lince SA**
 
-## Proyectos destacados
+Más de 4 años construyendo software de gestión que usan equipos reales todos los días: CRMs, plataformas internas, búsqueda semántica sobre documentos y automatizaciones que reemplazan trabajo manual.
 
-- **CogniThreat** · Plataforma de código abierto para gestionar y visualizar inteligencia de amenazas. [Backend](https://github.com/damianr93/cogni-threat-back) · [Frontend](https://github.com/damianr93/cogni-threat-front)
-- **DS RAG** · Búsqueda semántica y respuestas con enlaces a documentos de Google Drive, Dropbox y OneDrive. [Backend](https://github.com/damianr93/ds-rag-back) · [Frontend](https://github.com/damianr93/ds-rag-front)
-- **CRM Lince** · Gestión de clientes, seguimiento y mensajería automatizada. [Backend](https://github.com/damianr93/CRM-lince-back) · [Frontend](https://github.com/damianr93/CRM-lince)
-- **Conciliaciones bancarias** · Gestión de conciliaciones con hojas de trabajo, incidencias y permisos. [Backend](https://github.com/damianr93/conciliaciones-bancarias-back) · [Frontend](https://github.com/damianr93/conciliaciones-bancarias-front)
-- **OneDrive + n8n** · API que recorre carpetas de OneDrive y devuelve los archivos en un formato listo para usar en n8n. [Repositorio](https://github.com/damianr93/recursividad-onedrive-n8n)
+---
+
+## Experiencia
+
+### Lince SA — Desarrollador Fullstack
+- **CRM comercial**: gestión de clientes, seguimiento de oportunidades y mensajería automatizada.
+- **Plataforma integral interna**: backend y frontend que centralizan los procesos operativos de la empresa.
+- **Conciliaciones bancarias**: hojas de trabajo, gestión de incidencias y control de permisos por rol.
+- **Hoja de trabajo para operadores**: herramienta a medida adaptada a flujos operativos específicos.
+
+### Proyectos para concesionarios oficiales Toyota
+- **SGA**: sistema de gestión para un concesionario (backend NestJS con tests y frontend React).
+- **Chatbot de encuestas de calidad**: automatización de la recolección de feedback de clientes.
+- **Sitios web comerciales** para concesionarios.
+
+### IA y automatización
+- **RAG sobre documentos**: búsqueda semántica y respuestas con referencia a archivos de Google Drive, Dropbox y OneDrive.
+- **Integración OneDrive + n8n**: API que recorre carpetas y entrega los archivos listos para flujos de automatización.
+- **Procesamiento de reportes Excel**: reorganización automática de datos exportados desde sistemas de gestión.
+
+### Open source
+- **[CogniThreat](https://github.com/damianr93/cogni-threat-back)**: plataforma de inteligencia de amenazas para gestionar y visualizar indicadores ([backend](https://github.com/damianr93/cogni-threat-back) · [frontend](https://github.com/damianr93/cogni-threat-front)).
+
+---
+
+## Stack
+
+| Área | Tecnologías |
+|---|---|
+| Lenguajes | TypeScript, JavaScript |
+| Backend | Node.js, NestJS, Express, REST APIs |
+| Frontend | React, Vite |
+| Datos | PostgreSQL, MongoDB, Prisma |
+| IA y automatización | RAG, embeddings, n8n, chatbots |
+| Prácticas | Arquitectura limpia/hexagonal, testing, Docker |
+
+---
+
+La mayor parte de mi trabajo está en repositorios privados de clientes y empleadores.
